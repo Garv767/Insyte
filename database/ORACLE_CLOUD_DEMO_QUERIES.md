@@ -7,7 +7,7 @@
 ## 💡 Quick Tips for Oracle Cloud Web UI (Database Actions)
 - **For `SELECT` queries (Sections 1 & 2):** Select/highlight the query and click the **Run Statement (▶)** button or press `Ctrl + Enter`.
 - **For PL/SQL blocks (Section 3):** Click the **Run Script (📄▶)** button or press `F5` so that the `DBMS_OUTPUT` panel captures and displays the printed output.
-a
+
 ---
 
 ## 📊 SECTION 1: Analytical & Operational Views
